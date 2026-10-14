@@ -4,7 +4,41 @@ Visual effects for tModLoader mods, taken out of the Lunatic Cultist Movset so o
 can use them. The library adds nothing to the game by itself.
 
 Shader sources live in `LunaticMovset-tools/Shaders/AstralFx`; `compile-shaders.ps1`
-compiles them into `Assets/Effects`.
+compiles them into `Assets/Effects`. Those tools are not part of this repository; only the
+compiled `.fxc` files are kept here.
+
+## Requirements
+
+- [tModLoader](https://github.com/tModLoader/tModLoader) (Steam install) with its mod
+  build targets (`tMLMod.targets`)
+- .NET 8 SDK (the project targets `net8.0`)
+
+## Building
+
+`AstralFx.csproj` imports `tMLMod.targets` from
+`C:\Program Files (x86)\Steam\steamapps\common\tModLoader`. If tModLoader is installed
+elsewhere, edit that path in the `.csproj`. Then either clone the repository into
+tModLoader's `ModSources` folder and use *Workshop > Develop Mods > Build + Reload* in the
+game, or run `dotnet build`.
+
+## Mod info
+
+Defined in `build.txt`: internal name `AstralFx`, display name "Astral FX Library",
+version 0.1, `side = Both`. `description.txt` holds the in-game description and
+`Localization/en-US_Mods.AstralFx.hjson` the localization file.
+
+## Project layout
+
+```
+AstralFx.cs          Mod class (empty: the library adds no content)
+Graphics/            Procedural shapes, magic circle, sprite art, cosmic sky,
+                     black hole renderer, player effects
+Systems/             Shared screen distortion filter and gravitational lens
+World/               Terrain carving
+Assets/Effects/      Compiled shaders: CosmicSky, Distortion, Lens (.fxc)
+Assets/Textures/     Star4.png
+Localization/        hjson localization
+```
 
 ## Using it from another mod
 
