@@ -1,7 +1,7 @@
-author = Vini
+author = DiasDoVini
 version = 0.1
 displayName = Astral FX Library
 homepage =
-description = Biblioteca de efeitos visuais para mods: formas procedurais, circulos magicos, distorcao de tela, lente gravitacional e o ceu cosmico animado.
+description = Visual effects library for mods: procedural shapes, magic circles, screen distortion, gravitational lensing and the animated cosmic sky.
 side = Both
 buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, *.md
