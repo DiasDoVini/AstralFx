@@ -1,5 +1,5 @@
-Biblioteca de efeitos visuais reaproveitaveis para mods do tModLoader.
+A library of reusable visual effects for tModLoader mods.
 
-Traz formas desenhadas em codigo (discos, aneis, brilhos, feixes), circulos magicos animados, um sistema de distorcao de tela compartilhado, a lente gravitacional dos buracos negros, ajudantes de animacao de sprites e rastros, e o ceu cosmico animado que preenche qualquer sprite.
+It provides shapes drawn in code (discs, rings, glows, beams), animated magic circles, a shared screen distortion system, the gravitational lens of black holes, sprite and trail animation helpers, and the animated cosmic sky that fills any sprite.
 
-Sozinha ela nao adiciona nada ao jogo: serve para outros mods usarem.
+On its own it adds nothing to the game: it exists for other mods to use.
